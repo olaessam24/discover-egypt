@@ -12,8 +12,3 @@ http://localhost/discover_egypt/
 عشان كده الوصول للوحة بيكون من الرابط مباشرة، أو بكتابته في URL:
 
 http://discover-egypt-ola.rf.gd/discover_egypt/admin
-
-وبعدها بتظهر صفحة تسجيل الدخول، وبيانات الدخول هي:
-
-اسم المستخدم: (admin)
-الباسورد: (password)
